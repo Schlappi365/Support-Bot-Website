@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support Bot</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    color:#0f172a;
+    overflow-x:hidden;
+    background:#0b1020;
+}
+
+/* Animated background */
+.background{
+    position:fixed;
+    inset:0;
+    z-index:-1;
+    background: linear-gradient(120deg, #0b1020, #111a3a, #0b1020);
+    overflow:hidden;
+}
+
+.blob{
+    position:absolute;
+    width:500px;
+    height:500px;
+    background:rgba(88,101,242,0.25);
+    filter:blur(120px);
+    border-radius:50%;
+    animation:float 12s infinite ease-in-out;
+}
+
+.blob:nth-child(2){
+    background:rgba(0,255,200,0.18);
+    top:40%;
+    left:60%;
+    animation-delay:2s;
+}
+
+.blob:nth-child(3){
+    background:rgba(255,0,150,0.15);
+    top:20%;
+    left:30%;
+    animation-delay:4s;
+}
+
+@keyframes float{
+    0%,100%{transform:translateY(0) translateX(0);}
+    50%{transform:translateY(-60px) translateX(40px);}
+}
+
+/* NAV */
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    backdrop-filter:blur(15px);
+    background:rgba(10,15,35,0.6);
+    border-bottom:1px solid rgba(255,255,255,0.08);
+    z-index:1000;
+}
+
+.nav-container{
+    max-width:1200px;
+    margin:auto;
+    padding:18px 24px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:1.2rem;
+    font-weight:800;
+    color:white;
+}
+
+.nav-links{
+    display:flex;
+    gap:25px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#cbd5e1;
+    font-weight:600;
+    transition:.2s;
+}
+
+.nav-links a:hover{
+    color:#5865F2;
+}
+
+/* SECTIONS */
+section{
+    max-width:1100px;
+    margin:auto;
+    padding:140px 24px;
+}
+
+/* HERO */
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:4rem;
+    font-weight:800;
+    color:white;
+    animation:fadeIn 1s ease-out;
+}
+
+.hero p{
+    font-size:1.2rem;
+    color:#94a3b8;
+    margin-top:20px;
+    margin-bottom:35px;
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+/* BUTTON */
+.btn{
+    display:inline-block;
+    padding:15px 28px;
+    background:#5865F2;
+    color:white;
+    border-radius:14px;
+    text-decoration:none;
+    font-weight:700;
+    transition:.25s;
+}
+
+.btn:hover{
+    transform:translateY(-3px) scale(1.02);
+    box-shadow:0 15px 40px rgba(88,101,242,.35);
+}
+
+/* CARD */
+.card{
+    background:rgba(255,255,255,0.06);
+    border:1px solid rgba(255,255,255,0.1);
+    border-radius:24px;
+    padding:40px;
+    backdrop-filter:blur(20px);
+    color:#e2e8f0;
+    box-shadow:0 20px 60px rgba(0,0,0,0.4);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+}
+
+.section-title{
+    font-size:2.5rem;
+    font-weight:800;
+    margin-bottom:30px;
+    color:white;
+}
+
+h3{
+    margin-top:30px;
+    margin-bottom:10px;
+    color:#f1f5f9;
+}
+
+ul{
+    padding-left:25px;
+}
+
+li{
+    margin-bottom:10px;
+    color:#cbd5e1;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:50px 20px;
+    color:#64748b;
+}
+
+@media(max-width:768px){
+.hero h1{font-size:2.5rem;}
+.section-title{font-size:2rem;}
+.card{padding:25px;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="background">
+    <div class="blob"></div>
+    <div class="blob"></div>
+    <div class="blob"></div>
+</div>
+
+<nav>
+    <div class="nav-container">
+        <div class="logo">🤖 Support Bot</div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#tos">Terms</a>
+            <a href="#privacy">Privacy</a>
+        </div>
+    </div>
+</nav>
+
+<section id="home" class="hero">
+    <div>
+        <h1>Support Bot</h1>
+        <p>Moderner Discord Bot mit klaren Regeln & Datenschutz</p>
+
+        <a class="btn" href="https://discord.gg/PsJx7cPruE" target="_blank">
+            Discord Support Server
+        </a>
+    </div>
+</section>
+
+<section id="tos">
+    <div class="card">
+        <h2 class="section-title">📜 ┃ Terms of Service</h2>
+
+        <h3>1. Nutzung des Bots</h3>
+        <ul>
+            <li>Der Bot darf nicht für illegale oder schädliche Zwecke verwendet werden.</li>
+            <li>Die Nutzung muss den Discord-Richtlinien entsprechen.</li>
+            <li>Verstöße gegen Discord Regeln gelten auch hier.</li>
+        </ul>
+
+        <h3>2. Rechte</h3>
+        <ul>
+            <li>Server Owner können den Bot jederzeit entfernen.</li>
+            <li>Das Bot-Team kann den Zugriff jederzeit einschränken.</li>
+        </ul>
+
+        <h3>3. Sanktionen</h3>
+        <ul>
+            <li>Blacklist bei Verstößen möglich.</li>
+        </ul>
+    </div>
+</section>
+
+<section id="privacy">
+    <div class="card">
+        <h2 class="section-title">🔒 ┃ Privacy Policy</h2>
+
+        <h3>1. Daten</h3>
+        <ul>
+            <li>Server-ID, User-ID, Kanal-ID</li>
+            <li>Bot-Konfigurationen</li>
+        </ul>
+
+        <h3>2. Nutzung</h3>
+        <ul>
+            <li>Daten werden nur für Bot-Funktionen genutzt.</li>
+        </ul>
+
+        <h3>3. Löschung</h3>
+        <ul>
+            <li>Owner kann jederzeit Löschung anfragen.</li>
+        </ul>
+    </div>
+</section>
+
+<footer>
+    © 2026 Support Bot • All Rights Reserved
+</footer>
+
+</body>
+</html>
